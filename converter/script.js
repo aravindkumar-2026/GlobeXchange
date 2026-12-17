@@ -46,7 +46,7 @@ async function convertCurrency() {
         // Send conversion request to Java backend
 
         let response = await fetch(
-            `http://localhost:8080/convert?amount=${encodeURIComponent(amount)}&from=${encodeURIComponent(from)}&to=${encodeURIComponent(to)}`
+            `https://globexchange-backend-p49k.onrender.com/convert?amount=${encodeURIComponent(amount)}&from=${encodeURIComponent(from)}&to=${encodeURIComponent(to)}`
         );
 
         let data = await response.json();
