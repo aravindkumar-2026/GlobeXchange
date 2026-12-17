@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Currency Converter</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Currency Converter</h1>
+        <p class="subtitle">Convert currencies easily</p>
+
+        <label>Enter Amount:</label>
+        <input type="number" id="amount" placeholder="Enter amount" value="1" min="0">
+
+        <label>From:</label>
+        <select id="fromCurrency">
+            <option value="INR">INR - Indian Rupee</option>
+            <option value="USD">USD - US Dollar</option>
+            <option value="EUR">EUR - Euro</option>
+            <option value="GBP">GBP - British Pound</option>
+            <option value="JPY">JPY - Japanese Yen</option>
+            <option value="AED">AED - UAE Dirham</option>
+            <option value="CAD">CAD - Canadian Dollar</option>
+            <option value="AUD">AUD - Australian Dollar</option>
+            <option value="SGD">SGD - Singapore Dollar</option>
+            <option value="CHF">CHF - Swiss Franc</option>
+            <option value="CNY">CNY - Chinese Yuan</option>
+            <option value="NZD">NZD - New Zealand Dollar</option>
+            <option value="SAR">SAR - Saudi Riyal</option>
+            <option value="MYR">MYR - Malaysian Ringgit</option>
+            <option value="THB">THB - Thai Baht</option>
+            <option value="KRW">KRW - South Korean Won</option>
+        </select>
+
+        <button id="swapButton" onclick="swapCurrency()">Swap Currencies</button>
+
+        <label>To:</label>
+        <select id="toCurrency">
+            <option value="USD">USD - US Dollar</option>
+            <option value="INR">INR - Indian Rupee</option>
+            <option value="EUR">EUR - Euro</option>
+            <option value="GBP">GBP - British Pound</option>
+            <option value="JPY">JPY - Japanese Yen</option>
+            <option value="AED">AED - UAE Dirham</option>
+            <option value="CAD">CAD - Canadian Dollar</option>
+            <option value="AUD">AUD - Australian Dollar</option>
+            <option value="SGD">SGD - Singapore Dollar</option>
+            <option value="CHF">CHF - Swiss Franc</option>
+            <option value="CNY">CNY - Chinese Yuan</option>
+            <option value="NZD">NZD - New Zealand Dollar</option>
+            <option value="SAR">SAR - Saudi Riyal</option>
+            <option value="MYR">MYR - Malaysian Ringgit</option>
+            <option value="THB">THB - Thai Baht</option>
+            <option value="KRW">KRW - South Korean Won</option>
+        </select>
+
+        <button onclick="convertCurrency()">Convert</button>
+        <button id="clearButton" onclick="clearConverter()">Clear</button>
+
+        <div class="result-box">
+            <h2 id="result">Converted amount will appear here</h2>
+            <p id="rate"></p>
+            <p id="updated"></p>
+            <p id="error"></p>
+        </div>
+
+        <div class="history">
+            <h2>Conversion History</h2>
+            <button id="historyButton" onclick="clearHistory()">Clear History</button>
+
+            <ul id="historyList">
+                <li>No conversion history yet.</li>
+            </ul>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
